@@ -1,0 +1,18 @@
+Adjustments file for green beret difficulty level
+||
+Health of the characters. Order:
+Rambo, Rambo with charm, Grunt, Suicide Bomber, Tough guy, , Tank, Truck, , Boat
+|30|45|4|3|16|0|99|16|0|74|
+Weapons Info
+machine gun,bow,launcher,knife,explosion,launcher2
+Damage:|1|5|13|50|10|20|
+Pause between shots in 0,1 sec |1|7|10|1|1|10|
+Shooting distance |90|90|90|10|1|30|
+Delay for aiming (tough guy) in 0,1 sec. |1|
+HP of buildings:
+crate|3|
+tent|4|
+house and prison|9|
+Others|4|
+
+
